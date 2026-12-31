@@ -33,7 +33,7 @@
     "js-yaml": "^4.3.2",
     "proxy-addr": "^2.0.8",
     "qs": "^6.16.1",
-    "minimatch": "^11.0.1"
+    "minimatch": "^11.0.7"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.0",
